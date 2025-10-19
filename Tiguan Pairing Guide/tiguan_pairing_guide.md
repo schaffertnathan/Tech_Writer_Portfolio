@@ -18,18 +18,18 @@ Ensure the following conditions are met to guarantee a smooth pairing experience
 
 ### 1. Initiate Connection on the Mobile Device
 
-On your Android Device, navigate to the Bluetooth Settings menu.
+On your Android Phone, navigate to the Bluetooth Settings menu.
 
 1.  Go into your phone's **[Settings]** menu
 2.  Select **[Connections]** and then select **[Bluetooth]**.
 
 ![Bluetooth Settings button](Files/Phone%20Bluetooth%20Settings.jpg)
 
-### 2. Pair The Device to the Vehicle
+### 2. Pair The Phone to the Vehicle
 
 1.  Scroll down to **Available devices**
 2.  Click on the Bluetooth name of your vehicle
-3.  A **pairing request** will display on the device. Click **[Pair]**
+3.  A **pairing request** will display on the phone. Click **[Pair]**
 4.  Another **pairing request** will also display on the vehicle's infotainment screen. Click **[Yes]** or **[Pair]**
 
 ![Pairing Request](Files/Phone%20Accept%20Pair.jpg)
@@ -49,5 +49,6 @@ Both the car and the phone will ask for permission to share data.
 ### 4. Finalize Connection and Launch
 
 The system will now configure the connection and prepare to launch the application.
+
 
 * **On the Car Screen:** Wait for the Android Auto interface to appear, replacing the standard car menu.
